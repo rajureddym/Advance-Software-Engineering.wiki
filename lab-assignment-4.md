@@ -1,1 +1,1 @@
-![](https://github.com/nagarajureddymyaka/ASE-PROJECT/blob/master/Lab%20Assignment%204/Documentation/Capture3.PNG)![](https://github.com/nagarajureddymyaka/ASE-PROJECT/blob/master/Lab%20Assignment%204/Documentation/Capture2.PNG)
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%204/Documentation/Capture.PNG)![](https://github.com/nagarajureddymyaka/ASE-PROJECT/blob/master/Lab%20Assignment%204/Documentation/Capture3.PNG)![](https://github.com/nagarajureddymyaka/ASE-PROJECT/blob/master/Lab%20Assignment%204/Documentation/Capture2.PNG)
