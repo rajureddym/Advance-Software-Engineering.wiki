@@ -12,7 +12,11 @@ Complete the following tasks with Ionic Framework:
 
 Below are the screenshots which describe about the given tasks:
 
+page 1:
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture1.PNG)
 
+page 2:
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture2.PNG)
+
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/testcase.PNG)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(5).png)
-![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(3).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(2).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(1).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture4.PNG)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture3.PNG)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture2.PNG)
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(3).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(2).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(1).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture4.PNG)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture3.PNG)
