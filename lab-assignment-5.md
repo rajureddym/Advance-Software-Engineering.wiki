@@ -12,11 +12,36 @@ Complete the following tasks with Ionic Framework:
 
 Below are the screenshots which describe about the given tasks:
 
+In Mobile Phone (Android)::
+ 
 page 1:
+
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture1.PNG)
 
-page 2:
+page 2:(Login Page)
+
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture2.PNG)
 
+page 3:(SignUp page)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture3.PNG)
+
+page 4:(Home page)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture4.PNG)
+
+In Webpage::
+
+page 1:
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(1).png)
+
+page 2:
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(2).png)
+
+page 3:
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(3).png)
+
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/testcase.PNG)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(5).png)
-![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(3).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(2).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Screenshot%20(1).png)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture4.PNG)![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%205/documentation/Capture3.PNG)
