@@ -22,7 +22,7 @@ Home page
 
 Signup page
 
-![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/Screenshot_1.png)
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/Screenshot1.png)
 
 select photo
 
