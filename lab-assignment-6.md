@@ -10,9 +10,27 @@ After Signup, show an Activity named “Home” which has a Map with Custom Mark
 
  Signup page
 
-![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/wireframes/Capture1.PNG)
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/wireframe1.PNG)
 
 
 Home page
 
-![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/wireframes/Capture2.PNG)
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/wireframe2.PNG)
+
+
+## Screen shots
+
+Signup page
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/Screenshot_1.png)
+
+select photo
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/Screenshot_2.png)
+
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%206/documentation/Screenshot_3.png)
+
+
+
+
