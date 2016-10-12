@@ -6,3 +6,13 @@ Extend your application created in Lab tutorial 5 with the following:
  ->Use Yslow to analyse the performance of all your htmls
 
  ->Deploy your application to your android device
+
+## Wireframes
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_1.PNG)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_2.PNG)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_3.PNG)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_4.PNG)
