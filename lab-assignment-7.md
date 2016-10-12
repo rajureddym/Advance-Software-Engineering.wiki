@@ -19,3 +19,21 @@ Extend your application created in Lab tutorial 5 with the following:
 
 ### Home
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_4.PNG)
+
+# Mobile Deployment
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_1.png) 
+
+
+
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_2.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_3.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_4.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_5.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_6.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_7.png)
