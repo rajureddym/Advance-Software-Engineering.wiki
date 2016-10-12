@@ -11,11 +11,11 @@ Extend your application created in Lab tutorial 5 with the following:
 
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_1.PNG)
 
-Login Page
+### Login Page
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_2.PNG)
 
-SignUp Page
+### SignUp Page
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_3.PNG)
 
-Home
+### Home
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/wireframe_4.PNG)
