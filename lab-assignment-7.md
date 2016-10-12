@@ -34,6 +34,10 @@ Extend your application created in Lab tutorial 5 with the following:
 
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_4.png)
 
+##  Login Page
+
+### username and password fields are must and username should be email format ,password should of min 6 character length  
+
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_5.png)
 
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_6.png)
