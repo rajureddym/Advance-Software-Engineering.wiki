@@ -24,8 +24,10 @@ Extend your application created in Lab tutorial 5 with the following:
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_1.png) 
 
 
+## SignUp Page
 
-
+### until you enter the required fields with correct format(full name, email, username), signup button won't enable.
+  
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_2.png)
 
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_3.png)
