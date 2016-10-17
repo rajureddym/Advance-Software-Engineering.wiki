@@ -44,9 +44,25 @@ Extend your application created in Lab tutorial 5 with the following:
 
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_7.png)
 
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_8.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_9.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot_10.png)
+
 ## In Web browser
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot%20(11).png)
 
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot%20(17).png)
 
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/Screenshot%20(18).png)
+# performance analysis using YSlow
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/performance_1.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/performance_2.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/performance_3.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/performance_4.png)
+
+![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%207/documentation/performance_5.png)
