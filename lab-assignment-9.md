@@ -10,6 +10,8 @@
 
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%209/documentation/208.PNG)
 
+give any input image url ,application will gerearte related tags to that images.
+
 ![](https://github.com/nagarajureddymyaka/Ase_Assignments/blob/master/Lab%20Assignment%209/documentation/209.PNG)
 
 ### Reference:
